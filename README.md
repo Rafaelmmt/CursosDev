@@ -1,2 +1,2 @@
 # CursosDev
-Cursos de desenvolvimento web.
+Repositório para armazenar cursos e estudos de desenvolvimento concluídos.  
